@@ -14,12 +14,17 @@ An end-to-end recommendation system combining **Matrix Factorization (Truncated 
 | Model | Precision@5 | Recall@5 | NDCG@5 |
 | :--- | :---: | :---: | :---: |
 | Popularity Baseline | 0.0921 | 0.2810 | 0.1833 |
-| Content-Based (TF-IDF) | 0.1340 | 0.4411 | 0.3226 |
+| Content-Based (TF-IDF) | 0.1340 | 0.4411 | 0.3230 |
 | Collaborative Filtering (SVD) | 0.0628 | 0.1898 | 0.1541 |
 | **Hybrid (0.75 SVD + 0.25 TF-IDF)** | **0.0827** | **0.2696** | **0.2154** |
 
 ## How to Run Locally
 
 1. Install dependencies:
-   ```bash
    pip install numpy pandas scikit-learn scipy matplotlib streamlit
+
+2. Train models, generate evaluation charts, and export artifacts:
+   python major_recommender_engine.py
+
+3. Launch the interactive web interface:
+   streamlit run app.py
